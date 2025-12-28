@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>final project</title>
+  </head>
+  <body>
+    <div id="maindiv">
+      <div class="nav-bar">
+        <div class="nav-bar-left">
+          <img src="image-video/logo.png" alt="" />
+        </div>
+
+        <div class="nav-bar-right">
+          <button class="selected-button">Home</button>
+          <button class="nav-bar-right-button">Destination</button>
+          <button class="nav-bar-right-button">Budget Planner</button>
+          <button class="nav-bar-right-button">Contact</button>
+          <button class="nav-bar-right-button">About</button>
+
+          <div class="login">
+            <button>SIGN UP</button>
+            <button>LOGIN</button>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="text-section">
+          <h1>Plan your Perfect Trip, Effortlessly.</h1>
+          <p>
+            Discover destination, plan budgets, <br />and build itineraries in
+            minutes.
+          </p>
+          <div class="text-btn">
+            <button class="text-btn-btn" id="plan" ><a  href="#later-section">Start planning</a></button>
+            <button class="text-btn-btn" id="destination">
+              Explore Destination
+            </button>
+          </div>
+        </div>
+
+        <video autoplay muted loop plays-inline class="video">
+          <source
+            src="image-video/WhatsApp Video 2025-12-28 at 13.47.30 (1).mp4"
+            type="video/mp4 "
+         />
+        </video>
+      </div>
+
+      <div id="later-section">
+        <h2>Plan Your Trip</h2> 
+        
+        <form >
+            <label for="state-selection" >Select city : </label>
+            <select name="question"  id="state-selection" Placeholder="Enter city">
+                <option value="1st">Uttrakhand</option>
+                <option value="1st">Himachal Pradesh</option>
+                <option value="1st">Jammu & kashmir</option>
+                <option value="1st">Ladakh</option>
+                <option value="1st">Delhi</option>
+                <option value="1st">Mumbai</option>
+                <option value="1st">Goa</option>
+                <option value="1st">Meghalya</option>
+            </select>
+
+
+        </form>
+      </div>
+    </div>
+    <div class="footer">
+      <p>tripper @ 2025</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
